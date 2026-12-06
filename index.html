@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4e4eb">
+  <title>PURR.EXE — PurrOS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="desktop" class="wallpaper-blush">
+    <div class="wallpaper-art" aria-hidden="true">
+      <div class="sky-cloud cloud-one"></div><div class="sky-cloud cloud-two"></div><div class="sky-cloud cloud-three"></div>
+      <div class="hill hill-back"></div><div class="hill hill-front"></div>
+      <div class="wallpaper-wordmark"><strong>purr.os</strong><span>two agents · one system</span></div>
+    </div>
+    <header class="menu-bar">
+      <button class="brand menu-item" data-action="welcome">🐾 &nbsp;PURR.EXE</button>
+      <nav class="menu-nav" aria-label="Desktop menu">
+        <button class="menu-item" data-action="files">File</button><button class="menu-item" data-action="notes">Edit</button>
+        <button class="menu-item" data-action="archive">View</button><button class="menu-item" data-action="files">Mission</button>
+        <button class="menu-item" data-action="windows">Window</button><button class="menu-item" data-action="notes">Help</button>
+      </nav>
+      <div class="menubar-right"><span class="system-symbols">◉ &nbsp; ◖)) &nbsp; ▰</span><time id="clock"></time></div>
+    </header>
+    <div id="desktop-icons" class="desktop-icons"></div>
+    <main id="window-layer" aria-label="Open application windows"></main>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <footer id="dock" class="dock" aria-label="Applications"></footer>
+  </div>
+</body>
+</html>
