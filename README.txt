@@ -23,3 +23,5 @@ Both players share one keyboard; the fourth wrong answer by either player fails 
 Save data is local to each browser/device, migrated from the original purr-exe-v1 key if available.
 Audio plays after user interaction. Battery percentage will be illustrative when browser battery data is unavailable.
 The macOS-inspired menu uses original SVG icons, and is not a literal OS status bar.
+
+FIXES: cat portraits and cat selectors have no visible frames or circles; macOS top-right indicators are decoration only; Choose Agents is taller so Save Agents is visible.
