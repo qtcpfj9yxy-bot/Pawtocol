@@ -9,7 +9,7 @@ const MISSIONS = [
       "CAT"
     ],
     "restored": "welcome.txt",
-    "story": "Hello, little agents. Our computer has lost its memories.\nTwo fragments make every file whole.\nPlease keep working together. — P.U.R.R.",
+    "story": "Hello, little agents. Our computer has lost its memories.\nTwo fragments make every file whole.\nPlease keep working together. — pawtocol",
     "encoding": "caesar"
   },
   {
@@ -48,7 +48,7 @@ const MISSIONS = [
       "YARN"
     ],
     "restored": "identity.txt",
-    "story": "Identity restored: P.U.R.R. means Parallel Utility Recovery Relay.\nIt was built to be repaired by two agents.",
+    "story": "Identity restored: PAWTOCOL means Parallel Agent Workstation for Two-Operator Cipher Operations.\nIt was built to be repaired by two agents.",
     "encoding": "atbash"
   },
   {

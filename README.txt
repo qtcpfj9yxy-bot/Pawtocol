@@ -1,40 +1,25 @@
-PURR.EXE — WEB EDITION
+PAWTOCOL — GITHUB PAGES WEB BUILD
 
-This is a complete browser conversion of the original Tkinter game.
-It preserves the original six missions, ciphers, notes, two agents, shared
-fourth-mistake failure rule, unlocks, recovered stories, desktop apps and ending.
+Files:
+  index.html
+  style.css
+  data.js
+  script.js
+  assets/cats/cat_1.png ... cat_6.png
 
-FILES
-- index.html  : entry point (GitHub Pages)
-- style.css   : fully rounded macOS-inspired interface
-- data.js     : original mission data and Notes.txt content
-- script.js   : windows, input, gameplay, browser saving, generated cat SVGs, audio
+To publish:
+1. Extract ZIP and upload the contents (not the enclosing folder) to your GitHub repository.
+2. Open Settings > Pages, select Deploy from a branch, main, /(root).
+3. Open your GitHub Pages URL.
 
-HOW TO PUBLISH ON GITHUB PAGES
-1. Create a public GitHub repository (for example, purr-exe).
-2. Upload all FOUR files to the repository ROOT (not a subfolder).
-3. Open repository Settings > Pages.
-4. Under Build and deployment, choose Deploy from a branch.
-5. Select main and / (root), then Save.
-6. Open https://YOUR-USERNAME.github.io/purr-exe/
+To test locally, open index.html in a browser (no Python required).
+Works offline once the files are loaded. No external dependencies.
 
-The game can also be previewed by opening index.html in Safari or Chrome.
+Controls:
+Player 1: WASD move, F choose, G delete, H submit.
+Player 2: Arrow keys move, Enter choose, / delete, Right Shift submit.
+Both players share one keyboard; the fourth wrong answer by either player fails both.
 
-CONTROLS
-Player 1: WASD navigate, F select, G delete, H submit.
-Player 2: Arrow keys navigate, Enter select, / delete, RIGHT Shift submit.
-Both players play locally on ONE computer and can click virtual keys.
-
-SAVING
-Progress, names, cats and preferences are saved in browser localStorage.
-They persist when refreshing on the same browser/device, but DO NOT sync
-between separate devices. Clearing site data deletes local progress.
-
-AUDIO AND CATS
-The files you uploaded did not include the original assets/ directory.
-This edition therefore generates its own six SVG cat portraits and short
-sound effects through Web Audio; no additional files are necessary.
-Your original WAV samples and PNG cats can be added later if available.
-
-Notes: Online multiplayer needs an additional shared backend, not just
-GitHub Pages. The site is macOS-inspired, not Apple system software.
+Save data is local to each browser/device, migrated from the original purr-exe-v1 key if available.
+Audio plays after user interaction. Battery percentage will be illustrative when browser battery data is unavailable.
+The macOS-inspired menu uses original SVG icons, and is not a literal OS status bar.
