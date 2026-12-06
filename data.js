@@ -81,7 +81,7 @@ const MISSIONS = [
 const NOTES = [
   [
     "Start here",
-    "Welcome to Notes.txt!\n\nTwo people play on ONE physical keyboard.\nEach player decodes a different fragment. Both must succeed.\n\nPLAYER 1: W A S D move; F chooses a key; G deletes; H submits.\nPLAYER 2: arrow keys move; Enter chooses a key; / deletes; Right Shift submits.\n\nA wrong submission counts as one mistake. After FOUR mistakes by either player, BOTH lose the mission. At three mistakes you have one last chance.\n\nOpen Files to start. Close or minimize the Notes window at any time."
+    "Welcome to PAWTOCOL!\n\nTwo people play on ONE physical keyboard.\nEach player decodes a different fragment. Both must succeed.\n\nPLAYER 1: W A S D move; F chooses a key; G deletes; H submits.\nPLAYER 2: arrow keys move; Enter chooses a key; / deletes; Right Shift submits.\n\nA wrong submission counts as one mistake. After FOUR mistakes by either player, BOTH lose the mission. At three mistakes you have one last chance.\n\nOpen Files to start. Close or minimize the Notes window at any time."
   ],
   [
     "Caesar",
